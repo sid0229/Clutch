@@ -1,0 +1,2048 @@
+{
+  "tasks": {
+    "d9eb4ef8-df95-4b3d-bad2-378c9ad032fd": {
+      "title": "Submit College Project",
+      "deadline": "2026-07-05T23:00:00",
+      "estimated_effort": 4.5,
+      "priority": "high",
+      "details": "Extracted from: Submit college project by Sunday 11pm. Needs 4 hours of intense work.",
+      "id": "d9eb4ef8-df95-4b3d-bad2-378c9ad032fd",
+      "created_at": "2026-06-29T18:13:58.820700",
+      "last_touched": "2026-06-29T18:13:58.831255",
+      "subtasks": [
+        {
+          "title": "Initial research, environment setup, and outline",
+          "estimated_effort": 1.1,
+          "completed": false
+        },
+        {
+          "title": "Core implementation of logic and features",
+          "estimated_effort": 2.2,
+          "completed": false
+        },
+        {
+          "title": "Testing, styling fixes, and review",
+          "estimated_effort": 1.2,
+          "completed": false
+        }
+      ],
+      "status": "completed",
+      "avoidance_score": 14,
+      "is_contract_signed": false,
+      "contract_text": "I, Sid, commit to completing the task 'Submit College Project' by Sunday, Jul 05 at 11:00 PM. I have allocated 4.5 hours across my calendar for focus blocks. If I fail, Clutch will post an autopsy analysis of my procrastination.",
+      "intervention_triggered": false,
+      "emergency_mode_active": true,
+      "emergency_plan": {
+        "survival_plan": [
+          {
+            "time_range": "0 - 15 mins",
+            "task": "Isolate yourself. Turn off notifications. Read the prompt requirements and write down the bare minimum structure."
+          },
+          {
+            "time_range": "15 - 75 mins",
+            "task": "Core development / drafting phase. Code/write without editing. Solve the primary functional requirement first."
+          },
+          {
+            "time_range": "75 - 105 mins",
+            "task": "Integration & Assembly. Put parts together. Verify it runs, compiles, or renders correctly."
+          },
+          {
+            "time_range": "105 - 120 mins",
+            "task": "Wrap up and submit. Create files, review the checklist, deploy/upload. Don't polish, just submit."
+          }
+        ],
+        "doc_url": "https://docs.google.com/document/d/1ClutcHEmergencYDocuMentIdPlaN2026/edit",
+        "doc_draft": "# Clutch Emergency Template: Submit College Project\n\n## \ud83d\udea8 MISSION CRITICAL GOAL\nBriefly write the 1-sentence outcome that counts as a pass.\n\n## \ud83d\udee0\ufe0f CORE SPECIFICATIONS\n1. [Core requirement A - Focus first]\n2. [Core requirement B - Focus second]\n\n## \ud83d\udcdd EXECUTIVE DRAFT / BOILERPLATE\n*Double-click this section and start dumping raw thoughts. Do not edit spelling or structure yet.*\n\n## \ud83c\udfc1 DELIVERABLES CHECKLIST\n- [ ] Working version uploaded\n- [ ] Screenshots / build logs verified\n- [ ] Submission portal clicked\n"
+      },
+      "autopsy_report": {
+        "status": "missed",
+        "analysis": "For the task 'Submit College Project', you triggered Emergency Mode in the final hours. Although the task was completed, the workflow suffered from severe procrastination and lack of early touch patterns.",
+        "behavioral_insight": "Insight: You delay starting tasks with a 'high' priority until the last 72 hours. Next time, let's schedule an easy 15-minute 'zero-friction warm-up block' on day one."
+      }
+    },
+    "567ed266-8ac9-42bc-98aa-825f03185989": {
+      "title": "Scheduled Call/Meeting",
+      "deadline": "2026-06-30T18:00:00",
+      "estimated_effort": 1.5,
+      "priority": "medium",
+      "details": "Extracted from: call rohan tomorrow morning",
+      "id": "567ed266-8ac9-42bc-98aa-825f03185989",
+      "created_at": "2026-06-29T18:15:13.254831",
+      "last_touched": "2026-06-29T18:16:03.465707",
+      "subtasks": [
+        {
+          "title": "Initial research, environment setup, and outline",
+          "estimated_effort": 0.5,
+          "completed": false
+        },
+        {
+          "title": "Core implementation of logic and features",
+          "estimated_effort": 1.0,
+          "completed": false
+        },
+        {
+          "title": "Testing, styling fixes, and review",
+          "estimated_effort": 0.5,
+          "completed": false
+        }
+      ],
+      "status": "completed",
+      "avoidance_score": 0,
+      "is_contract_signed": true,
+      "contract_text": "I, Sid, commit to completing the task 'Scheduled Call/Meeting' by Tuesday, Jun 30 at 06:00 PM. I have allocated 1.5 hours across my calendar for focus blocks. If I fail, Clutch will post an autopsy analysis of my procrastination.",
+      "intervention_triggered": false,
+      "emergency_mode_active": true,
+      "emergency_plan": {
+        "survival_plan": [
+          {
+            "time_range": "0 - 15 mins",
+            "task": "Isolate yourself. Turn off notifications. Read the prompt requirements and write down the bare minimum structure."
+          },
+          {
+            "time_range": "15 - 75 mins",
+            "task": "Core development / drafting phase. Code/write without editing. Solve the primary functional requirement first."
+          },
+          {
+            "time_range": "75 - 105 mins",
+            "task": "Integration & Assembly. Put parts together. Verify it runs, compiles, or renders correctly."
+          },
+          {
+            "time_range": "105 - 120 mins",
+            "task": "Wrap up and submit. Create files, review the checklist, deploy/upload. Don't polish, just submit."
+          }
+        ],
+        "doc_url": "https://docs.google.com/document/d/1ClutcHEmergencYDocuMentIdPlaN2026/edit",
+        "doc_draft": "# Clutch Emergency Template: Scheduled Call/Meeting\n\n## \ud83d\udea8 MISSION CRITICAL GOAL\nBriefly write the 1-sentence outcome that counts as a pass.\n\n## \ud83d\udee0\ufe0f CORE SPECIFICATIONS\n1. [Core requirement A - Focus first]\n2. [Core requirement B - Focus second]\n\n## \ud83d\udcdd EXECUTIVE DRAFT / BOILERPLATE\n*Double-click this section and start dumping raw thoughts. Do not edit spelling or structure yet.*\n\n## \ud83c\udfc1 DELIVERABLES CHECKLIST\n- [ ] Working version uploaded\n- [ ] Screenshots / build logs verified\n- [ ] Submission portal clicked\n"
+      },
+      "autopsy_report": {
+        "status": "missed",
+        "analysis": "For the task 'Scheduled Call/Meeting', you triggered Emergency Mode in the final hours. Although the task was completed, the workflow suffered from severe procrastination and lack of early touch patterns.",
+        "behavioral_insight": "Insight: You delay starting tasks with a 'high' priority until the last 72 hours. Next time, let's schedule an easy 15-minute 'zero-friction warm-up block' on day one."
+      }
+    },
+    "4c831dd3-e61d-46ae-9ba7-d71ac8028427": {
+      "title": "New Task",
+      "deadline": "2026-07-05T23:00:00",
+      "estimated_effort": 3.0,
+      "priority": "medium",
+      "details": "Extracted from: Build a portfolio website by Sunday 11pm",
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa",
+      "id": "4c831dd3-e61d-46ae-9ba7-d71ac8028427",
+      "created_at": "2026-06-29T18:38:56.160592",
+      "last_touched": "2026-06-29T18:38:56.160592",
+      "subtasks": [
+        {
+          "title": "Initial research, environment setup, and outline",
+          "estimated_effort": 0.8,
+          "completed": false
+        },
+        {
+          "title": "Core implementation of logic and features",
+          "estimated_effort": 1.5,
+          "completed": false
+        },
+        {
+          "title": "Testing, styling fixes, and review",
+          "estimated_effort": 0.7,
+          "completed": false
+        }
+      ],
+      "status": "pending",
+      "avoidance_score": 0,
+      "is_contract_signed": false,
+      "contract_text": "I commit to completing 'New Task' by Sunday, Jul 05 at 11:00 PM. I have allocated 3.0 hours of focus time. If I fail, Clutch will run a behavioral autopsy.",
+      "intervention_triggered": false,
+      "emergency_mode_active": false,
+      "emergency_plan": null,
+      "autopsy_report": null
+    },
+    "ba988de4-c366-40f9-8cb7-9ef0eee18e89": {
+      "title": "Scheduled Call/Meeting",
+      "deadline": "2026-06-30T18:00:00",
+      "estimated_effort": 1.5,
+      "priority": "medium",
+      "details": "Extracted from: call rohan tomorrow",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "id": "ba988de4-c366-40f9-8cb7-9ef0eee18e89",
+      "created_at": "2026-06-29T18:44:50.025034",
+      "last_touched": "2026-06-29T18:48:29.042995",
+      "subtasks": [
+        {
+          "title": "Initial research, environment setup, and outline",
+          "estimated_effort": 0.5,
+          "completed": false
+        },
+        {
+          "title": "Core implementation of logic and features",
+          "estimated_effort": 1.0,
+          "completed": false
+        },
+        {
+          "title": "Testing, styling fixes, and review",
+          "estimated_effort": 0.5,
+          "completed": false
+        }
+      ],
+      "status": "completed",
+      "avoidance_score": 0,
+      "is_contract_signed": true,
+      "contract_text": "I commit to completing 'Scheduled Call/Meeting' by Tuesday, Jun 30 at 06:00 PM. I have allocated 1.5 hours of focus time. If I fail, Clutch will run a behavioral autopsy.",
+      "intervention_triggered": false,
+      "emergency_mode_active": true,
+      "emergency_plan": {
+        "survival_plan": [
+          {
+            "time_range": "0 - 15 mins",
+            "task": "Isolate yourself. Turn off notifications. Read the prompt requirements and write down the bare minimum structure."
+          },
+          {
+            "time_range": "15 - 75 mins",
+            "task": "Core development / drafting phase. Code/write without editing. Solve the primary functional requirement first."
+          },
+          {
+            "time_range": "75 - 105 mins",
+            "task": "Integration & Assembly. Put parts together. Verify it runs, compiles, or renders correctly."
+          },
+          {
+            "time_range": "105 - 120 mins",
+            "task": "Wrap up and submit. Create files, review the checklist, deploy/upload. Don't polish, just submit."
+          }
+        ],
+        "doc_url": "https://docs.google.com/document/d/1ClutcHEmergencYDocuMentIdPlaN2026/edit",
+        "doc_draft": "# Clutch Emergency Template: Scheduled Call/Meeting\n\n## \ud83d\udea8 MISSION CRITICAL GOAL\nBriefly write the 1-sentence outcome that counts as a pass.\n\n## \ud83d\udee0\ufe0f CORE SPECIFICATIONS\n1. [Core requirement A - Focus first]\n2. [Core requirement B - Focus second]\n\n## \ud83d\udcdd EXECUTIVE DRAFT / BOILERPLATE\n*Double-click this section and start dumping raw thoughts. Do not edit spelling or structure yet.*\n\n## \ud83c\udfc1 DELIVERABLES CHECKLIST\n- [ ] Working version uploaded\n- [ ] Screenshots / build logs verified\n- [ ] Submission portal clicked\n"
+      },
+      "autopsy_report": {
+        "status": "missed",
+        "analysis": "For the task 'Scheduled Call/Meeting', you triggered Emergency Mode in the final hours. Although the task was completed, the workflow suffered from severe procrastination and lack of early touch patterns.",
+        "behavioral_insight": "Insight: You delay starting tasks with a 'high' priority until the last 72 hours. Next time, let's schedule an easy 15-minute 'zero-friction warm-up block' on day one."
+      },
+      "negotiation_options": null
+    },
+    "23bb8616-4c60-48e4-a051-ca11e6aa8dbc": {
+      "title": "Submit project",
+      "deadline": "2026-06-30T15:00:00",
+      "estimated_effort": 3.0,
+      "priority": "medium",
+      "details": "Submit the project by tomorrow at 3 PM.",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "id": "23bb8616-4c60-48e4-a051-ca11e6aa8dbc",
+      "created_at": "2026-06-29T18:59:10.342976",
+      "last_touched": "2026-06-29T19:00:03.270985",
+      "subtasks": [
+        {
+          "title": "Final review of project deliverables",
+          "estimated_effort": 1.0,
+          "completed": false
+        },
+        {
+          "title": "Compile and package all submission files",
+          "estimated_effort": 0.75,
+          "completed": false
+        },
+        {
+          "title": "Complete official submission form/platform details",
+          "estimated_effort": 0.75,
+          "completed": false
+        },
+        {
+          "title": "Verify successful submission and receipt",
+          "estimated_effort": 0.5,
+          "completed": false
+        }
+      ],
+      "status": "completed",
+      "avoidance_score": 0,
+      "is_contract_signed": true,
+      "contract_text": "I commit to completing 'Submit project' by Tuesday, Jun 30 at 03:00 PM. I have allocated 3.0 hours of focus time. If I fail, Clutch will run a behavioral autopsy.",
+      "intervention_triggered": false,
+      "emergency_mode_active": true,
+      "emergency_plan": {
+        "survival_plan": [
+          {
+            "time_range": "Minute 0 - 5",
+            "task": "URGENT Setup & Prioritization: Open submission portal, locate guidelines, create a 'SUBMIT_NOW' folder. Mentally commit: Submission at all costs, not perfection. Identify absolute critical components for submission."
+          },
+          {
+            "time_range": "Minute 5 - 50",
+            "task": "CRITICAL File Compilation & Assembly (45 min): Focus solely on 'Compile and package all submission files'. Rapidly gather ALL required project components. Perform a surface-level check for *presence* of files. Zip/package the primary submission archive."
+          },
+          {
+            "time_range": "Minute 50 - 95",
+            "task": "Submission Form Completion (45 min): Navigate to the online submission form. Accurately fill out ALL MANDATORY fields first. Attach the compiled project archive. Do NOT get sidetracked by optional fields or minor formatting."
+          },
+          {
+            "time_range": "Minute 95 - 115",
+            "task": "Pre-Submit Sanity Check & Action (20 min): Perform a *rapid, critical error scan* of the entire submission form and uploaded files on the platform. Focus on: Right file uploaded? Project title correct? Name/ID correct? Breathe, then click 'Submit Project'."
+          },
+          {
+            "time_range": "Minute 115 - 120",
+            "task": "IMMEDIATE Verification & Screenshot (5 min): 'Verify successful submission and receipt'. Immediately look for the on-screen submission confirmation. Screenshot it. Check your email for a submission receipt."
+          }
+        ],
+        "doc_url": null,
+        "doc_draft": "# Project Submission Checklist - EMERGENCY MODE\n\n**Project Name:** [INSERT PROJECT NAME]\n**Deadline:** [TODAY - X minutes/hours left]\n\n---\n\n## 1. Submission Guidelines - CRITICAL REVIEW (5 minutes max)\n\n*   [ ] Re-read *only* the \"Submission Requirements\" section of the guidelines.\n*   [ ] Note specific file types, naming conventions, and required artifacts.\n*   [ ] Identify the submission platform URL and login details.\n\n---\n\n## 2. File Compilation & Packaging (Prioritized)\n\n*   **CORE DELIVERABLES (Absolutely Essential for Submission):**\n    *   [ ] `[Main Report/Document]` - [File Name]\n    *   [ ] `[Codebase/Application]` - [File Name/Folder]\n    *   [ ] `[Presentation Slides (if required)]` - [File Name]\n    *   [ ] `[Other Critical Artifacts]` - [File Name]\n*   **PACKAGING:**\n    *   [ ] All files gathered into a single `SUBMISSION_FINAL` folder.\n    *   [ ] Folder/Files named according to guidelines: `[ProjectName_YourName_Submission.zip]`\n    *   [ ] Create final archive (ZIP/RAR) if required.\n\n---\n\n## 3. Submission Platform Details\n\n*   **PLATFORM:** [e.g., Canvas, Moodle, Custom Portal]\n*   **LOGIN:** [Username/Email], [Password]\n*   **FORM FIELDS (Mandatory First):\n    *   [ ] Project Title: [Copy/Paste]\n    *   [ ] Your Name: [Verify]\n    *   [ ] Student ID: [Verify]\n    *   [ ] Course Name/Number: [Verify]\n    *   [ ] **UPLOAD:** `[Name of your packaged file.zip]`\n\n---\n\n## 4. Final Submission & Verification\n\n*   [ ] **ONE LAST GLANCE:** Quickly scan the uploaded files and form fields on the platform for obvious, critical errors. *Do NOT get bogged down in perfection.*\n*   [ ] **SUBMIT!** (Click the button)\n*   [ ] **VERIFY:**\n    *   [ ] Confirmation screen message.\n    *   [ ] Confirmation email.\n    *   [ ] Screenshot the confirmation page/email for proof.\n\n---\n\n## EMERGENCY PROTOCOL REMINDERS:\n\n*   **SPEED OVER PERFECTION:** Get it in. Fix later if possible (and only if absolutely necessary).\n*   **MINIMIZE DISTRACTIONS:** Silence phone, close irrelevant tabs.\n*   **BREATHE:** You've got this. Just follow the steps."
+      },
+      "autopsy_report": {
+        "status": "met",
+        "analysis": "The project was submitted with exceptional promptness, being completed less than a minute after its creation. Despite Emergency Mode being triggered, the task was finalized well ahead of its deadline, requiring minimal visible effort post-creation and effectively leveraging the perceived urgency.",
+        "behavioral_insight": "You excel at immediate execution when a task is in 'Emergency Mode', often completing items almost instantly after they appear, significantly before their deadlines. This pattern suggests you might be creating tasks at the very final stage of completion or thrive under conditions of high perceived urgency."
+      },
+      "negotiation_options": null
+    }
+  },
+  "calendar_events": [
+    {
+      "id": "mock-event--1-11-0",
+      "summary": "Brunch with friends",
+      "start": "2026-06-28T11:00:00",
+      "end": "2026-06-28T13:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event--1-16-0",
+      "summary": "Gym Session",
+      "start": "2026-06-28T16:00:00",
+      "end": "2026-06-28T17:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event--1-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-06-28T19:00:00",
+      "end": "2026-06-28T20:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event--1-0-0",
+      "summary": "Sleep",
+      "start": "2026-06-28T00:00:00",
+      "end": "2026-06-28T08:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-0-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-06-29T10:00:00",
+      "end": "2026-06-29T11:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-0-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-06-29T13:00:00",
+      "end": "2026-06-29T14:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-0-15-30",
+      "summary": "Database Lab",
+      "start": "2026-06-29T15:30:00",
+      "end": "2026-06-29T17:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-0-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-06-29T19:00:00",
+      "end": "2026-06-29T20:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-0-0-0",
+      "summary": "Sleep",
+      "start": "2026-06-29T00:00:00",
+      "end": "2026-06-29T08:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-1-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-06-30T10:00:00",
+      "end": "2026-06-30T11:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-1-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-06-30T13:00:00",
+      "end": "2026-06-30T14:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-1-15-30",
+      "summary": "Database Lab",
+      "start": "2026-06-30T15:30:00",
+      "end": "2026-06-30T17:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-1-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-06-30T19:00:00",
+      "end": "2026-06-30T20:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-1-0-0",
+      "summary": "Sleep",
+      "start": "2026-06-30T00:00:00",
+      "end": "2026-06-30T08:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-2-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-07-01T10:00:00",
+      "end": "2026-07-01T11:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-2-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-07-01T13:00:00",
+      "end": "2026-07-01T14:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-2-15-30",
+      "summary": "Database Lab",
+      "start": "2026-07-01T15:30:00",
+      "end": "2026-07-01T17:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-2-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-01T19:00:00",
+      "end": "2026-07-01T20:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-2-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-01T00:00:00",
+      "end": "2026-07-01T08:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-3-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-07-02T10:00:00",
+      "end": "2026-07-02T11:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-3-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-07-02T13:00:00",
+      "end": "2026-07-02T14:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-3-15-30",
+      "summary": "Database Lab",
+      "start": "2026-07-02T15:30:00",
+      "end": "2026-07-02T17:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-3-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-02T19:00:00",
+      "end": "2026-07-02T20:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-3-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-02T00:00:00",
+      "end": "2026-07-02T08:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-4-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-07-03T10:00:00",
+      "end": "2026-07-03T11:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-4-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-07-03T13:00:00",
+      "end": "2026-07-03T14:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-4-15-30",
+      "summary": "Database Lab",
+      "start": "2026-07-03T15:30:00",
+      "end": "2026-07-03T17:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-4-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-03T19:00:00",
+      "end": "2026-07-03T20:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-4-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-03T00:00:00",
+      "end": "2026-07-03T08:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-5-11-0",
+      "summary": "Brunch with friends",
+      "start": "2026-07-04T11:00:00",
+      "end": "2026-07-04T13:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-5-16-0",
+      "summary": "Gym Session",
+      "start": "2026-07-04T16:00:00",
+      "end": "2026-07-04T17:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-5-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-04T19:00:00",
+      "end": "2026-07-04T20:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-5-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-04T00:00:00",
+      "end": "2026-07-04T08:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-6-11-0",
+      "summary": "Brunch with friends",
+      "start": "2026-07-05T11:00:00",
+      "end": "2026-07-05T13:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-6-16-0",
+      "summary": "Gym Session",
+      "start": "2026-07-05T16:00:00",
+      "end": "2026-07-05T17:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-6-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-05T19:00:00",
+      "end": "2026-07-05T20:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-6-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-05T00:00:00",
+      "end": "2026-07-05T08:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-7-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-07-06T10:00:00",
+      "end": "2026-07-06T11:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-7-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-07-06T13:00:00",
+      "end": "2026-07-06T14:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-7-15-30",
+      "summary": "Database Lab",
+      "start": "2026-07-06T15:30:00",
+      "end": "2026-07-06T17:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-7-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-06T19:00:00",
+      "end": "2026-07-06T20:30:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "mock-event-7-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-06T00:00:00",
+      "end": "2026-07-06T08:00:00",
+      "is_work_block": false,
+      "task_id": null
+    },
+    {
+      "id": "work-block-d9eb4ef8-df95-4b3d-bad2-378c9ad032fd-3",
+      "summary": "Clutch: Focus on 'Submit College Project' (Block 3)",
+      "start": "2026-07-05T13:00:00",
+      "end": "2026-07-05T13:30:00",
+      "is_work_block": true,
+      "task_id": "d9eb4ef8-df95-4b3d-bad2-378c9ad032fd"
+    },
+    {
+      "id": "work-block-d9eb4ef8-df95-4b3d-bad2-378c9ad032fd-2",
+      "summary": "Clutch: Focus on 'Submit College Project' (Block 2)",
+      "start": "2026-07-05T14:00:00",
+      "end": "2026-07-05T16:00:00",
+      "is_work_block": true,
+      "task_id": "d9eb4ef8-df95-4b3d-bad2-378c9ad032fd"
+    },
+    {
+      "id": "work-block-d9eb4ef8-df95-4b3d-bad2-378c9ad032fd-1",
+      "summary": "Clutch: Focus on 'Submit College Project' (Block 1)",
+      "start": "2026-07-05T21:00:00",
+      "end": "2026-07-05T23:00:00",
+      "is_work_block": true,
+      "task_id": "d9eb4ef8-df95-4b3d-bad2-378c9ad032fd"
+    },
+    {
+      "id": "work-block-567ed266-8ac9-42bc-98aa-825f03185989-1",
+      "summary": "Clutch: Focus on 'Scheduled Call/Meeting' (Block 1)",
+      "start": "2026-06-30T14:00:00",
+      "end": "2026-06-30T15:30:00",
+      "is_work_block": true,
+      "task_id": "567ed266-8ac9-42bc-98aa-825f03185989"
+    },
+    {
+      "id": "mock-event--1-11-0",
+      "summary": "Brunch with friends",
+      "start": "2026-06-28T11:00:00",
+      "end": "2026-06-28T13:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event--1-16-0",
+      "summary": "Gym Session",
+      "start": "2026-06-28T16:00:00",
+      "end": "2026-06-28T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event--1-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-06-28T19:00:00",
+      "end": "2026-06-28T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event--1-0-0",
+      "summary": "Sleep",
+      "start": "2026-06-28T00:00:00",
+      "end": "2026-06-28T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-0-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-06-29T10:00:00",
+      "end": "2026-06-29T11:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-0-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-06-29T13:00:00",
+      "end": "2026-06-29T14:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-0-15-30",
+      "summary": "Database Lab",
+      "start": "2026-06-29T15:30:00",
+      "end": "2026-06-29T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-0-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-06-29T19:00:00",
+      "end": "2026-06-29T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-0-0-0",
+      "summary": "Sleep",
+      "start": "2026-06-29T00:00:00",
+      "end": "2026-06-29T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-1-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-06-30T10:00:00",
+      "end": "2026-06-30T11:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-1-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-06-30T13:00:00",
+      "end": "2026-06-30T14:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-1-15-30",
+      "summary": "Database Lab",
+      "start": "2026-06-30T15:30:00",
+      "end": "2026-06-30T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-1-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-06-30T19:00:00",
+      "end": "2026-06-30T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-1-0-0",
+      "summary": "Sleep",
+      "start": "2026-06-30T00:00:00",
+      "end": "2026-06-30T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-2-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-07-01T10:00:00",
+      "end": "2026-07-01T11:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-2-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-07-01T13:00:00",
+      "end": "2026-07-01T14:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-2-15-30",
+      "summary": "Database Lab",
+      "start": "2026-07-01T15:30:00",
+      "end": "2026-07-01T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-2-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-01T19:00:00",
+      "end": "2026-07-01T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-2-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-01T00:00:00",
+      "end": "2026-07-01T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-3-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-07-02T10:00:00",
+      "end": "2026-07-02T11:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-3-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-07-02T13:00:00",
+      "end": "2026-07-02T14:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-3-15-30",
+      "summary": "Database Lab",
+      "start": "2026-07-02T15:30:00",
+      "end": "2026-07-02T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-3-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-02T19:00:00",
+      "end": "2026-07-02T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-3-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-02T00:00:00",
+      "end": "2026-07-02T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-4-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-07-03T10:00:00",
+      "end": "2026-07-03T11:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-4-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-07-03T13:00:00",
+      "end": "2026-07-03T14:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-4-15-30",
+      "summary": "Database Lab",
+      "start": "2026-07-03T15:30:00",
+      "end": "2026-07-03T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-4-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-03T19:00:00",
+      "end": "2026-07-03T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-4-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-03T00:00:00",
+      "end": "2026-07-03T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-5-11-0",
+      "summary": "Brunch with friends",
+      "start": "2026-07-04T11:00:00",
+      "end": "2026-07-04T13:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-5-16-0",
+      "summary": "Gym Session",
+      "start": "2026-07-04T16:00:00",
+      "end": "2026-07-04T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-5-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-04T19:00:00",
+      "end": "2026-07-04T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-5-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-04T00:00:00",
+      "end": "2026-07-04T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-6-11-0",
+      "summary": "Brunch with friends",
+      "start": "2026-07-05T11:00:00",
+      "end": "2026-07-05T13:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-6-16-0",
+      "summary": "Gym Session",
+      "start": "2026-07-05T16:00:00",
+      "end": "2026-07-05T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-6-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-05T19:00:00",
+      "end": "2026-07-05T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-6-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-05T00:00:00",
+      "end": "2026-07-05T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-7-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-07-06T10:00:00",
+      "end": "2026-07-06T11:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-7-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-07-06T13:00:00",
+      "end": "2026-07-06T14:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-7-15-30",
+      "summary": "Database Lab",
+      "start": "2026-07-06T15:30:00",
+      "end": "2026-07-06T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-7-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-06T19:00:00",
+      "end": "2026-07-06T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event-7-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-06T00:00:00",
+      "end": "2026-07-06T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "work-block-4c831dd3-e61d-46ae-9ba7-d71ac8028427-2",
+      "summary": "Clutch: Focus on 'New Task' (Block 2)",
+      "start": "2026-07-05T18:00:00",
+      "end": "2026-07-05T19:00:00",
+      "is_work_block": true,
+      "task_id": "4c831dd3-e61d-46ae-9ba7-d71ac8028427",
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "work-block-4c831dd3-e61d-46ae-9ba7-d71ac8028427-1",
+      "summary": "Clutch: Focus on 'New Task' (Block 1)",
+      "start": "2026-07-05T21:00:00",
+      "end": "2026-07-05T23:00:00",
+      "is_work_block": true,
+      "task_id": "4c831dd3-e61d-46ae-9ba7-d71ac8028427",
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa"
+    },
+    {
+      "id": "mock-event--1-11-0",
+      "summary": "Brunch with friends",
+      "start": "2026-06-28T11:00:00",
+      "end": "2026-06-28T13:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event--1-16-0",
+      "summary": "Gym Session",
+      "start": "2026-06-28T16:00:00",
+      "end": "2026-06-28T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event--1-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-06-28T19:00:00",
+      "end": "2026-06-28T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event--1-0-0",
+      "summary": "Sleep",
+      "start": "2026-06-28T00:00:00",
+      "end": "2026-06-28T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-0-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-06-29T10:00:00",
+      "end": "2026-06-29T11:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-0-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-06-29T13:00:00",
+      "end": "2026-06-29T14:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-0-15-30",
+      "summary": "Database Lab",
+      "start": "2026-06-29T15:30:00",
+      "end": "2026-06-29T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-0-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-06-29T19:00:00",
+      "end": "2026-06-29T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-0-0-0",
+      "summary": "Sleep",
+      "start": "2026-06-29T00:00:00",
+      "end": "2026-06-29T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-1-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-06-30T10:00:00",
+      "end": "2026-06-30T11:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-1-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-06-30T13:00:00",
+      "end": "2026-06-30T14:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-1-15-30",
+      "summary": "Database Lab",
+      "start": "2026-06-30T15:30:00",
+      "end": "2026-06-30T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-1-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-06-30T19:00:00",
+      "end": "2026-06-30T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-1-0-0",
+      "summary": "Sleep",
+      "start": "2026-06-30T00:00:00",
+      "end": "2026-06-30T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-2-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-07-01T10:00:00",
+      "end": "2026-07-01T11:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-2-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-07-01T13:00:00",
+      "end": "2026-07-01T14:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-2-15-30",
+      "summary": "Database Lab",
+      "start": "2026-07-01T15:30:00",
+      "end": "2026-07-01T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-2-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-01T19:00:00",
+      "end": "2026-07-01T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-2-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-01T00:00:00",
+      "end": "2026-07-01T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-3-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-07-02T10:00:00",
+      "end": "2026-07-02T11:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-3-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-07-02T13:00:00",
+      "end": "2026-07-02T14:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-3-15-30",
+      "summary": "Database Lab",
+      "start": "2026-07-02T15:30:00",
+      "end": "2026-07-02T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-3-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-02T19:00:00",
+      "end": "2026-07-02T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-3-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-02T00:00:00",
+      "end": "2026-07-02T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-4-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-07-03T10:00:00",
+      "end": "2026-07-03T11:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-4-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-07-03T13:00:00",
+      "end": "2026-07-03T14:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-4-15-30",
+      "summary": "Database Lab",
+      "start": "2026-07-03T15:30:00",
+      "end": "2026-07-03T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-4-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-03T19:00:00",
+      "end": "2026-07-03T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-4-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-03T00:00:00",
+      "end": "2026-07-03T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-5-11-0",
+      "summary": "Brunch with friends",
+      "start": "2026-07-04T11:00:00",
+      "end": "2026-07-04T13:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-5-16-0",
+      "summary": "Gym Session",
+      "start": "2026-07-04T16:00:00",
+      "end": "2026-07-04T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-5-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-04T19:00:00",
+      "end": "2026-07-04T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-5-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-04T00:00:00",
+      "end": "2026-07-04T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-6-11-0",
+      "summary": "Brunch with friends",
+      "start": "2026-07-05T11:00:00",
+      "end": "2026-07-05T13:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-6-16-0",
+      "summary": "Gym Session",
+      "start": "2026-07-05T16:00:00",
+      "end": "2026-07-05T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-6-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-05T19:00:00",
+      "end": "2026-07-05T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-6-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-05T00:00:00",
+      "end": "2026-07-05T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-7-10-0",
+      "summary": "CS101 Lecture",
+      "start": "2026-07-06T10:00:00",
+      "end": "2026-07-06T11:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-7-13-0",
+      "summary": "Team Standup Meeting",
+      "start": "2026-07-06T13:00:00",
+      "end": "2026-07-06T14:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-7-15-30",
+      "summary": "Database Lab",
+      "start": "2026-07-06T15:30:00",
+      "end": "2026-07-06T17:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-7-19-0",
+      "summary": "Dinner & Wind-down",
+      "start": "2026-07-06T19:00:00",
+      "end": "2026-07-06T20:30:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "mock-event-7-0-0",
+      "summary": "Sleep",
+      "start": "2026-07-06T00:00:00",
+      "end": "2026-07-06T08:00:00",
+      "is_work_block": false,
+      "task_id": null,
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "work-block-23bb8616-4c60-48e4-a051-ca11e6aa8dbc-2",
+      "summary": "Clutch: Focus on 'Submit project' (Block 2)",
+      "start": "2026-06-29T22:00:00",
+      "end": "2026-06-29T23:00:00",
+      "is_work_block": true,
+      "task_id": "23bb8616-4c60-48e4-a051-ca11e6aa8dbc",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    },
+    {
+      "id": "work-block-23bb8616-4c60-48e4-a051-ca11e6aa8dbc-1",
+      "summary": "Clutch: Focus on 'Submit project' (Block 1)",
+      "start": "2026-06-30T08:00:00",
+      "end": "2026-06-30T10:00:00",
+      "is_work_block": true,
+      "task_id": "23bb8616-4c60-48e4-a051-ca11e6aa8dbc",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f"
+    }
+  ],
+  "agent_logs": [
+    {
+      "id": "355ce5fd-6e6b-46ec-a27d-a3f1c14cf497",
+      "agent": "Intake Agent",
+      "message": "Analyzing user task intake: 'Submit college project by Sunday 11pm. Needs 4 hours of intense work.'...",
+      "timestamp": "2026-06-29T18:13:58.820234"
+    },
+    {
+      "id": "b052c480-d4f5-4487-ba50-8677c6248000",
+      "agent": "Intake Agent",
+      "message": "Running in Mock Mode. Simulating metadata extraction...",
+      "timestamp": "2026-06-29T18:13:58.820460"
+    },
+    {
+      "id": "fe8dd89b-5a34-44a7-b197-753ec0668506",
+      "agent": "Intake Agent",
+      "message": "Mock Extracted: 'Submit College Project' (Deadline: 2026-07-05T23:00:00)",
+      "timestamp": "2026-06-29T18:13:58.820601"
+    },
+    {
+      "id": "685160c6-c3a0-441a-978d-64527c6b1903",
+      "agent": "Planner Agent",
+      "message": "Breaking down task 'Submit College Project' into micro-goals...",
+      "timestamp": "2026-06-29T18:13:58.820807"
+    },
+    {
+      "id": "0d6a0430-04a5-49f4-b0cb-fa6f01a9ccae",
+      "agent": "Planner Agent",
+      "message": "Mock Plan: Generated 3 development stages.",
+      "timestamp": "2026-06-29T18:13:58.820927"
+    },
+    {
+      "id": "286bbc5c-c51a-4ab6-9f0b-78da803d6a26",
+      "agent": "Planner Agent",
+      "message": "Scheduled 3 work blocks backwards from deadline for 'Submit College Project' (Total 4.5/4.5 hrs).",
+      "timestamp": "2026-06-29T18:13:58.822434"
+    },
+    {
+      "id": "58cdac5d-c47a-49fb-91a3-d5e996884bbd",
+      "agent": "System Monitor",
+      "message": "Simulated procrastination. Pushed back last_touched for 'Submit College Project' by 25.0 hours.",
+      "timestamp": "2026-06-29T18:13:58.825823"
+    },
+    {
+      "id": "60d7b0cb-7f4e-490e-857e-b6a368a093e1",
+      "agent": "Emergency Mode Agent",
+      "message": "\ud83d\udea8 Generating emergency survival plan for 'Submit College Project'...",
+      "timestamp": "2026-06-29T18:13:58.828331"
+    },
+    {
+      "id": "a2aa1b08-9a37-46fa-842d-03bd98ff0f0e",
+      "agent": "Emergency Mode Agent",
+      "message": "Mock Plan: Created standard 120-minute survival path.",
+      "timestamp": "2026-06-29T18:13:58.828715"
+    },
+    {
+      "id": "40b1903b-9159-4e15-8522-25c4e39db6cc",
+      "agent": "Emergency Mode Agent",
+      "message": "Created project template Document for 'Submit College Project' to eliminate blank-page paralysis.",
+      "timestamp": "2026-06-29T18:13:58.829174"
+    },
+    {
+      "id": "c812ee8e-8c9f-4fe2-b632-f832fb57dec0",
+      "agent": "Emergency Mode Agent",
+      "message": "\ud83d\udea8 Emergency Takeover active for 'Submit College Project'!",
+      "timestamp": "2026-06-29T18:13:58.829939"
+    },
+    {
+      "id": "514621cf-b7ba-469a-83c6-7d6c9181e514",
+      "agent": "Autopsy Agent",
+      "message": "Analyzing task lifecycle for 'Submit College Project'...",
+      "timestamp": "2026-06-29T18:13:58.831730"
+    },
+    {
+      "id": "95e82ac6-aae4-46ee-8494-e24d4d70c060",
+      "agent": "Autopsy Agent",
+      "message": "Mock Plan: Created behavioral insights.",
+      "timestamp": "2026-06-29T18:13:58.832145"
+    },
+    {
+      "id": "db30e773-3e97-4f28-9271-c043cc89020a",
+      "agent": "Autopsy Agent",
+      "message": "Completed post-deadline autopsy for 'Submit College Project'. Insight: Insight: You delay starting tasks with a 'high' priority until the last 72 hours. Next time, let's schedule an easy 15-minute 'zero-friction warm-up block' on day one.",
+      "timestamp": "2026-06-29T18:13:58.832947"
+    },
+    {
+      "id": "732bad52-01d6-42ad-ac7e-2a6db1712dcd",
+      "agent": "Intake Agent",
+      "message": "Analyzing user task intake: 'call rohan tomorrow morning'...",
+      "timestamp": "2026-06-29T18:15:13.249054"
+    },
+    {
+      "id": "f4778cbc-66c9-4b8f-be7c-0f81690e4347",
+      "agent": "Intake Agent",
+      "message": "Running in Mock Mode. Simulating metadata extraction...",
+      "timestamp": "2026-06-29T18:15:13.251834"
+    },
+    {
+      "id": "7f17c397-668d-4467-9bdc-2a025bbdd2f2",
+      "agent": "Intake Agent",
+      "message": "Mock Extracted: 'Scheduled Call/Meeting' (Deadline: 2026-06-30T18:00:00)",
+      "timestamp": "2026-06-29T18:15:13.253339"
+    },
+    {
+      "id": "27c2016d-7ff6-498b-8379-3facb48d2148",
+      "agent": "Planner Agent",
+      "message": "Breaking down task 'Scheduled Call/Meeting' into micro-goals...",
+      "timestamp": "2026-06-29T18:15:13.256246"
+    },
+    {
+      "id": "e36b1769-0562-464f-bcbb-891bf4369a41",
+      "agent": "Planner Agent",
+      "message": "Mock Plan: Generated 3 development stages.",
+      "timestamp": "2026-06-29T18:15:13.257528"
+    },
+    {
+      "id": "d9c5fbe7-8b58-4e38-a896-2603597dd236",
+      "agent": "Planner Agent",
+      "message": "Scheduled 1 work blocks backwards from deadline for 'Scheduled Call/Meeting' (Total 1.5/1.5 hrs).",
+      "timestamp": "2026-06-29T18:15:13.261800"
+    },
+    {
+      "id": "fcad7297-05c7-4a2a-ae42-b3d96aadbe0c",
+      "agent": "Intake Agent",
+      "message": "Commitment contract signed for 'Scheduled Call/Meeting'!",
+      "timestamp": "2026-06-29T18:15:38.517456"
+    },
+    {
+      "id": "556c832f-995c-44ce-8603-2c46ca07546b",
+      "agent": "Emergency Mode Agent",
+      "message": "\ud83d\udea8 Generating emergency survival plan for 'Scheduled Call/Meeting'...",
+      "timestamp": "2026-06-29T18:15:43.449461"
+    },
+    {
+      "id": "c8dd0b5c-ad17-4813-9037-6d46ccba0d96",
+      "agent": "Emergency Mode Agent",
+      "message": "Mock Plan: Created standard 120-minute survival path.",
+      "timestamp": "2026-06-29T18:15:43.451884"
+    },
+    {
+      "id": "23cf5b6d-478f-4da0-bfba-f8329ec45c79",
+      "agent": "Emergency Mode Agent",
+      "message": "Created project template Document for 'Scheduled Call/Meeting' to eliminate blank-page paralysis.",
+      "timestamp": "2026-06-29T18:15:43.453731"
+    },
+    {
+      "id": "a75d5f71-c61a-4975-a811-6ea14bcc8a49",
+      "agent": "Emergency Mode Agent",
+      "message": "\ud83d\udea8 Emergency Takeover active for 'Scheduled Call/Meeting'!",
+      "timestamp": "2026-06-29T18:15:43.456908"
+    },
+    {
+      "id": "cf9cc1e9-9ee1-4aaf-a74d-a71c6cf57ba7",
+      "agent": "Autopsy Agent",
+      "message": "Analyzing task lifecycle for 'Scheduled Call/Meeting'...",
+      "timestamp": "2026-06-29T18:16:03.468790"
+    },
+    {
+      "id": "4bfc8147-14dc-420e-9584-4b1c56e07b65",
+      "agent": "Autopsy Agent",
+      "message": "Mock Plan: Created behavioral insights.",
+      "timestamp": "2026-06-29T18:16:03.470727"
+    },
+    {
+      "id": "a70eee01-0559-41fe-90ca-5fb2206d40c6",
+      "agent": "Autopsy Agent",
+      "message": "Completed post-deadline autopsy for 'Scheduled Call/Meeting'. Insight: Insight: You delay starting tasks with a 'high' priority until the last 72 hours. Next time, let's schedule an easy 15-minute 'zero-friction warm-up block' on day one.",
+      "timestamp": "2026-06-29T18:16:03.473583"
+    },
+    {
+      "id": "ebbca86b-f3d9-40e9-b6f4-41d298d53cf3",
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa",
+      "agent": "Intake Agent",
+      "message": "Welcome to Clutch, Test User! Account created.",
+      "timestamp": "2026-06-29T18:38:35.460936"
+    },
+    {
+      "id": "3bfec238-f572-4f21-a433-091ea812fa5c",
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa",
+      "agent": "Intake Agent",
+      "message": "Analyzing user task intake: 'Build a portfolio website by Sunday 11pm'...",
+      "timestamp": "2026-06-29T18:38:56.158589"
+    },
+    {
+      "id": "91afca88-bcba-415e-8697-146522682847",
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa",
+      "agent": "Intake Agent",
+      "message": "Running in Mock Mode. Simulating metadata extraction...",
+      "timestamp": "2026-06-29T18:38:56.159411"
+    },
+    {
+      "id": "cda8858e-4117-4fe0-82ab-62edfdc940a2",
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa",
+      "agent": "Intake Agent",
+      "message": "Mock Extracted: 'New Task' (Deadline: 2026-07-05T23:00:00)",
+      "timestamp": "2026-06-29T18:38:56.160033"
+    },
+    {
+      "id": "eb6753ba-26f1-4d87-b7fd-d9d54f5f7c50",
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa",
+      "agent": "Planner Agent",
+      "message": "Breaking down task 'New Task' into micro-goals...",
+      "timestamp": "2026-06-29T18:38:56.161161"
+    },
+    {
+      "id": "c8ff6100-7d9c-4d6e-88ab-11931f3d005b",
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa",
+      "agent": "Planner Agent",
+      "message": "Mock Plan: Generated 3 development stages.",
+      "timestamp": "2026-06-29T18:38:56.161745"
+    },
+    {
+      "id": "f0e81616-386c-4304-bb5b-6cc355a584c6",
+      "user_id": "65a59ce1-3f40-4101-b927-46c0233e93aa",
+      "agent": "Planner Agent",
+      "message": "Scheduled 2 work blocks backwards from deadline for 'New Task' (Total 3.0/3.0 hrs).",
+      "timestamp": "2026-06-29T18:38:56.165427"
+    },
+    {
+      "id": "0f75a9f9-810f-4ed2-a280-5b05f641743e",
+      "user_id": "1bc5edd5-5fa6-43b5-b700-411888c50dba",
+      "agent": "Intake Agent",
+      "message": "Welcome to Clutch, Another User! Account created.",
+      "timestamp": "2026-06-29T18:39:13.871837"
+    },
+    {
+      "id": "2975ae4e-b136-4a36-ae7b-3a13a32a0613",
+      "user_id": "d4fe92c4-163d-4ab1-9e8c-e9ab11db1078",
+      "agent": "Intake Agent",
+      "message": "Welcome to Clutch, ok! Account created.",
+      "timestamp": "2026-06-29T18:41:35.462531"
+    },
+    {
+      "id": "328d0f07-82d9-4741-a09c-72edcdaf00ca",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Intake Agent",
+      "message": "Welcome to Clutch, ok! Account created.",
+      "timestamp": "2026-06-29T18:44:40.569010"
+    },
+    {
+      "id": "84c3d39f-9fec-47ae-91b9-0fce1fe8eaa3",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Intake Agent",
+      "message": "Analyzing user task intake: 'call rohan tomorrow'...",
+      "timestamp": "2026-06-29T18:44:50.012344"
+    },
+    {
+      "id": "e50a106d-28ee-4a29-9c26-f86c93fb6830",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Intake Agent",
+      "message": "Running in Mock Mode. Simulating metadata extraction...",
+      "timestamp": "2026-06-29T18:44:50.017593"
+    },
+    {
+      "id": "f9ec83ae-681f-4157-b093-f7d1d71b1b68",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Intake Agent",
+      "message": "Mock Extracted: 'Scheduled Call/Meeting' (Deadline: 2026-06-30T18:00:00)",
+      "timestamp": "2026-06-29T18:44:50.021571"
+    },
+    {
+      "id": "ce111e3d-0819-4ea6-ac61-92eb10dc8e73",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Planner Agent",
+      "message": "Breaking down task 'Scheduled Call/Meeting' into micro-goals...",
+      "timestamp": "2026-06-29T18:44:50.027792"
+    },
+    {
+      "id": "9bd226ca-9a30-4d29-a020-151decd85d53",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Planner Agent",
+      "message": "Mock Plan: Generated 3 development stages.",
+      "timestamp": "2026-06-29T18:44:50.030426"
+    },
+    {
+      "id": "073cee8f-98ab-4923-a229-0c799f007288",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Planner Agent",
+      "message": "Scheduled 1 work blocks backwards from deadline for 'Scheduled Call/Meeting' (Total 1.5/1.5 hrs).",
+      "timestamp": "2026-06-29T18:44:50.039522"
+    },
+    {
+      "id": "d18c15cd-de6a-4424-84d4-d349b7337e14",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Intake Agent",
+      "message": "Commitment contract signed for 'Scheduled Call/Meeting'!",
+      "timestamp": "2026-06-29T18:45:03.837179"
+    },
+    {
+      "id": "5eb5f27b-9d73-46e9-bff7-192310fd30cd",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Avoidance Detector Agent",
+      "message": "Task 'Scheduled Call/Meeting' touched. Avoidance reset to 0%.",
+      "timestamp": "2026-06-29T18:45:06.435518"
+    },
+    {
+      "id": "367d343e-5415-40f3-9bb7-b9020b4e2bd7",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "\ud83d\udea8 Generating emergency survival plan for 'Scheduled Call/Meeting'...",
+      "timestamp": "2026-06-29T18:45:12.681612"
+    },
+    {
+      "id": "3538f2ba-0f56-4ea6-8c14-bd92da5d0e80",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "Mock Plan: Created standard 120-minute survival path.",
+      "timestamp": "2026-06-29T18:45:12.686604"
+    },
+    {
+      "id": "04b608f5-0d3c-46f2-89e7-745f9785022c",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "Created project template Document for 'Scheduled Call/Meeting' to eliminate blank-page paralysis.",
+      "timestamp": "2026-06-29T18:45:12.691165"
+    },
+    {
+      "id": "befb80af-d820-46b3-8dd8-efd3ca41697a",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "\ud83d\udea8 Emergency Takeover active for 'Scheduled Call/Meeting'!",
+      "timestamp": "2026-06-29T18:45:12.697884"
+    },
+    {
+      "id": "48a5437e-1ebf-4b17-a75d-775174f9f7aa",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Autopsy Agent",
+      "message": "Analyzing task lifecycle for 'Scheduled Call/Meeting'...",
+      "timestamp": "2026-06-29T18:48:29.048732"
+    },
+    {
+      "id": "fa280731-0526-4733-91e3-653afcb6affd",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Autopsy Agent",
+      "message": "Mock Plan: Created behavioral insights.",
+      "timestamp": "2026-06-29T18:48:29.052042"
+    },
+    {
+      "id": "9b11f8b7-1af8-4ac2-baeb-e3843fb44b01",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Autopsy Agent",
+      "message": "Completed post-deadline autopsy for 'Scheduled Call/Meeting'. Insight: Insight: You delay starting tasks with a 'high' priority until the last 72 hours. Next time, let's schedule an easy 15-minute 'zero-friction warm-up block' on day one.",
+      "timestamp": "2026-06-29T18:48:29.056985"
+    },
+    {
+      "id": "866ce078-8370-4b4b-b09b-ccf92b4111a8",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Intake Agent",
+      "message": "Analyzing user task intake: 'call Karina'...",
+      "timestamp": "2026-06-29T18:53:29.175473"
+    },
+    {
+      "id": "b40555b7-3a7a-4eeb-a260-339cfbb2b485",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Intake Agent",
+      "message": "Extracted task successfully: 'Call Karina'",
+      "timestamp": "2026-06-29T18:53:31.514595"
+    },
+    {
+      "id": "af623fc1-d051-43c1-8ac5-3a749e66c6ca",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Planner Agent",
+      "message": "Breaking down task 'Call Karina' into micro-goals...",
+      "timestamp": "2026-06-29T18:53:31.523641"
+    },
+    {
+      "id": "d7dc3aad-8498-4e35-94a3-12a8b709e3df",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Planner Agent",
+      "message": "Generated 4 subtasks.",
+      "timestamp": "2026-06-29T18:53:35.453270"
+    },
+    {
+      "id": "8b4c669e-5b2c-4169-bc02-057195916c55",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Intake Agent",
+      "message": "Commitment contract signed for 'Call Karina'!",
+      "timestamp": "2026-06-29T18:53:52.612614"
+    },
+    {
+      "id": "67dc617f-de61-4f64-9880-367dfdead55b",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Autopsy Agent",
+      "message": "Analyzing task lifecycle for 'Call Karina'...",
+      "timestamp": "2026-06-29T18:53:59.844594"
+    },
+    {
+      "id": "27ae2d57-9527-4b85-9fcb-cbd4793afd81",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Autopsy Agent",
+      "message": "Compiled task autopsy insight successfully.",
+      "timestamp": "2026-06-29T18:54:03.947455"
+    },
+    {
+      "id": "1a1e5287-4c87-4e1a-a7b3-f1a93bb42d7f",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Autopsy Agent",
+      "message": "Completed post-deadline autopsy for 'Call Karina' (MISSED). Insight: You tend to deprioritize tasks lacking a concrete deadline, leading them to fall through the cracks even if they require substantial effort. For future calls and critical communications, set a clear due date to ensure timely action.",
+      "timestamp": "2026-06-29T18:54:03.957913"
+    },
+    {
+      "id": "cea5bee9-9582-4684-bc76-ef7b8e58576b",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Planner Agent",
+      "message": "Cleared all Clutch Focus work blocks from calendar.",
+      "timestamp": "2026-06-29T18:58:52.765202"
+    },
+    {
+      "id": "6e563cac-9481-4ddc-a2dd-7c426db8a3ee",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Intake Agent",
+      "message": "Analyzing user task intake: 'submit project tomorrow at 3pm'...",
+      "timestamp": "2026-06-29T18:59:07.215981"
+    },
+    {
+      "id": "5a63af23-da0d-4b8b-8b66-4129c901367d",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Intake Agent",
+      "message": "Extracted task successfully: 'Submit project'",
+      "timestamp": "2026-06-29T18:59:10.337501"
+    },
+    {
+      "id": "9113d6d3-42ac-43a8-af46-9425ef61d4d7",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Planner Agent",
+      "message": "Breaking down task 'Submit project' into micro-goals...",
+      "timestamp": "2026-06-29T18:59:10.346788"
+    },
+    {
+      "id": "9cf3ccbf-a5d3-44c1-a41b-64a818cdb1a6",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Planner Agent",
+      "message": "Generated 4 subtasks.",
+      "timestamp": "2026-06-29T18:59:14.122914"
+    },
+    {
+      "id": "ebc5317a-66ac-4440-856c-9afdda0fbc19",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Planner Agent",
+      "message": "Scheduled 2 work blocks backwards from deadline for 'Submit project' (Total 3.0/3.0 hrs).",
+      "timestamp": "2026-06-29T18:59:14.138263"
+    },
+    {
+      "id": "baa6714b-2c2c-4d73-940c-3f52077cfda6",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "\ud83d\udea8 Generating emergency survival plan for 'Submit project'...",
+      "timestamp": "2026-06-29T18:59:24.446992"
+    },
+    {
+      "id": "45989f1b-9641-4dc1-9b32-4e6350fabd52",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "\ud83d\udea8 Generating emergency survival plan for 'Submit project'...",
+      "timestamp": "2026-06-29T18:59:26.639926"
+    },
+    {
+      "id": "895f846a-3598-4f4c-af0e-69a07f4dbf69",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Intake Agent",
+      "message": "Commitment contract signed for 'Submit project'!",
+      "timestamp": "2026-06-29T18:59:31.350126"
+    },
+    {
+      "id": "1c8ac2da-23c1-45e2-9e26-27f00c692b37",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "\ud83d\udea8 Generating emergency survival plan for 'Submit project'...",
+      "timestamp": "2026-06-29T18:59:37.066061"
+    },
+    {
+      "id": "ddf9353e-0ca6-4b3d-9b73-16c459bc0c05",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Avoidance Detector Agent",
+      "message": "Task 'Submit project' touched. Avoidance reset to 0%.",
+      "timestamp": "2026-06-29T18:59:38.454050"
+    },
+    {
+      "id": "48d64a12-36f9-49a8-924e-e647e2e46e03",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "Generated survival schedule and Google Doc boilerplate.",
+      "timestamp": "2026-06-29T18:59:41.462996"
+    },
+    {
+      "id": "a5819a13-a611-42c7-9ef6-da93b506f57e",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "Created project template Document for 'Submit project' to eliminate blank-page paralysis.",
+      "timestamp": "2026-06-29T18:59:41.470152"
+    },
+    {
+      "id": "16d29b41-1386-44de-8abe-d452f3758f50",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "\ud83d\udea8 Emergency Takeover active for 'Submit project'!",
+      "timestamp": "2026-06-29T18:59:41.477478"
+    },
+    {
+      "id": "0dccdf93-c4dd-4ddc-b2e1-ab81062baa19",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "Generated survival schedule and Google Doc boilerplate.",
+      "timestamp": "2026-06-29T18:59:48.223232"
+    },
+    {
+      "id": "ff41c975-10c7-4a1e-9e53-368182b707d0",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "Created project template Document for 'Submit project' to eliminate blank-page paralysis.",
+      "timestamp": "2026-06-29T18:59:48.230604"
+    },
+    {
+      "id": "aa31ea24-d1f0-4ca9-8273-c7d91bc3efff",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "\ud83d\udea8 Emergency Takeover active for 'Submit project'!",
+      "timestamp": "2026-06-29T18:59:48.239342"
+    },
+    {
+      "id": "d7f9ece3-fb35-4a56-ad53-c02a54ce9dae",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Autopsy Agent",
+      "message": "Analyzing task lifecycle for 'Submit project'...",
+      "timestamp": "2026-06-29T18:59:53.136841"
+    },
+    {
+      "id": "76bca1f3-2e07-4f92-80af-63acf5aa6c37",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Autopsy Agent",
+      "message": "Compiled task autopsy insight successfully.",
+      "timestamp": "2026-06-29T18:59:58.257642"
+    },
+    {
+      "id": "b0a7ef1d-e0e8-4c96-96af-4513ae6660af",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Autopsy Agent",
+      "message": "Completed post-deadline autopsy for 'Submit project'. Insight: You excel at immediate execution when a task is in 'Emergency Mode', often completing items almost instantly after they appear, significantly before their deadlines. This pattern suggests you might be creating tasks at the very final stage of completion or thrive under conditions of high perceived urgency.",
+      "timestamp": "2026-06-29T18:59:58.268986"
+    },
+    {
+      "id": "47282f66-c9a6-472d-a0c0-2b5e974b15d6",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "Generated survival schedule and Google Doc boilerplate.",
+      "timestamp": "2026-06-29T19:00:03.259829"
+    },
+    {
+      "id": "7d18cd12-8ee9-44c2-8608-c350995c531a",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "Created project template Document for 'Submit project' to eliminate blank-page paralysis.",
+      "timestamp": "2026-06-29T19:00:03.266454"
+    },
+    {
+      "id": "064535ea-1065-45d1-be30-ce5d3235e487",
+      "user_id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "agent": "Emergency Mode Agent",
+      "message": "\ud83d\udea8 Emergency Takeover active for 'Submit project'!",
+      "timestamp": "2026-06-29T19:00:03.274754"
+    }
+  ],
+  "users": {
+    "65a59ce1-3f40-4101-b927-46c0233e93aa": {
+      "id": "65a59ce1-3f40-4101-b927-46c0233e93aa",
+      "name": "Test User",
+      "email": "testuser@demo.com",
+      "password_hash": "7e6e0c3079a08c5cc6036789b57e951f65f82383913ba1a49ae992544f1b4b6e",
+      "created_at": "2026-06-29T18:38:35.459477"
+    },
+    "1bc5edd5-5fa6-43b5-b700-411888c50dba": {
+      "id": "1bc5edd5-5fa6-43b5-b700-411888c50dba",
+      "name": "Another User",
+      "email": "another@demo.com",
+      "password_hash": "1d4598d1949b47f7f211134b639ec32238ce73086a83c2f745713b3f12f817e5",
+      "created_at": "2026-06-29T18:39:13.869856"
+    },
+    "d4fe92c4-163d-4ab1-9e8c-e9ab11db1078": {
+      "id": "d4fe92c4-163d-4ab1-9e8c-e9ab11db1078",
+      "name": "ok",
+      "email": "ok@mail.com",
+      "password_hash": "c05f901e08c195f96590cca97a357e41a4aaeac4eb4ab01b3df63f2be9d1b5c9",
+      "created_at": "2026-06-29T18:41:35.460294"
+    },
+    "62f8125c-a3c8-4001-b2ee-89ba5a19887f": {
+      "id": "62f8125c-a3c8-4001-b2ee-89ba5a19887f",
+      "name": "ok",
+      "email": "ok@gmail.com",
+      "password_hash": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df",
+      "created_at": "2026-06-29T18:44:40.565756"
+    }
+  },
+  "google_tokens": {}
+}

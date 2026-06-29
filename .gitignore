@@ -1,0 +1,48 @@
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Next.js build output
+.next/
+**/.next/
+out/
+build/
+
+# Local Environment Variables & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+**/.env
+**/.env.local
+firebase-service-account.json
+**/firebase-service-account.json
+
+# Python virtual environment and cache
+venv/
+.venv/
+ENV/
+__pycache__/
+*.pyc
+**/*.pyc
+**/__pycache__/
+.pytest_cache/
+
+# Operating System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
