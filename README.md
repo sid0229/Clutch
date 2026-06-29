@@ -1,4 +1,4 @@
-# Clutch ⚡️ Proactive AI Agent Productivity Platform
+# Clutch- Proactive AI Agent Productivity Platform
 
 Clutch is not just another reminder application — it is a proactive autonomous productivity platform that monitors your task list and calendar, auto-schedules work blocks, intervenes on procrastination, executes crisis workflows, and conducts post-deadline autopsies.
 
